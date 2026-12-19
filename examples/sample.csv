@@ -1,0 +1,5 @@
+order_id,customer,notes
+1001,Ada Lovelace,"Asked for delivery after 5pm"
+1002,Grace Hopper,"Contains a comma, and a quoted newline:
+please call on arrival"
+1003,,
